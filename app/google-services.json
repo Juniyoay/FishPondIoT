@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1060122383270",
+    "project_id": "pakaniwak-9e286",
+    "storage_bucket": "pakaniwak-9e286.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1060122383270:android:14cbf8b1b803e2ee3ff567",
+        "android_client_info": {
+          "package_name": "com.example.fishpondiot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6uKmzecSH7Ui-2hFq4_tmL_uJIxxTyRY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
